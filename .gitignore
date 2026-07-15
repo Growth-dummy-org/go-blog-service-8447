@@ -1,0 +1,4 @@
+/bin/
+*.exe
+blog
+.DS_Store
